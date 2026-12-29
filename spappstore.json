@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "全屏显示",
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "全屏显示",
+      "version": "0.16.2-alpha",
+      "versionCode": 27,
+      "summary": "全屏 CarPlay，中控固定 45 fps，仪表 30 fps。",
+      "author": "SiD",
+      "url": "packages/0x000000E9-0.16.2-alpha.vbf",
+      "size": 726556,
+      "sha256": "文件的 SHA-256",
+      "ihu": ["3.2"]
+    }
+  ]
+}
